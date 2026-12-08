@@ -3,7 +3,7 @@
 
 - 🔭 I’m currently working on [State Economic Resilience: 2008 Housing Crisis vs. 2020 COVID-19 Recession](https://state-recession-updated-laxry8gvfyqrciijxacappy.streamlit.app/)
 
-- 💬 Ask me about **I'm currently finishing up my degrees and learning about Data Analytics and how we can incorporate those teachings into my professional career. I'm planning on starting my corporate tax career and CPA studying when I graduate.**
+- 💬 Ask me about **Data Analytics and how we can incorporate those teachings into my professional career. I'm planning on starting my corporate tax career and CPA studying when I graduate.**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
