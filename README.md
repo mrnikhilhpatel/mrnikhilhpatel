@@ -9,6 +9,10 @@
 
 Education Table: | B.S. Finance and B.S. Accounting | Purdue University | 2027 |
 
+Skills / Tech Stack:
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![PowerBI](https://img.shields.io/badge/Power_BI-F2C811?style=flat-square&logo=powerbi&logoColor=black)
+
 Projects:
 ### State Economic Resilience: 2008 Housing Crisis vs. 2020 COVID-19 Recession
 Applied economic concepts and databases with Python to create a dashboard for local policymakers to have a better idea of how their state does relative to others and where improvements can be made
