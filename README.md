@@ -9,8 +9,6 @@
 
 Education Table: | B.S. Finance and B.S. Accounting | Purdue University | 2027 |
 
-Skills / Tech Stack: 
-
 Projects:
 ### State Economic Resilience: 2008 Housing Crisis vs. 2020 COVID-19 Recession
 Applied economic concepts and databases with Python to create a dashboard for local policymakers to have a better idea of how their state does relative to others and where improvements can be made
